@@ -1,0 +1,118 @@
+/* Codiffy Box Builder - storefront box builder. Colours follow the theme (currentColor). */
+.codiffy-box {
+	margin: 1em 0;
+}
+.codiffy-box-rules {
+	margin: 0 0 1em;
+}
+.codiffy-box-grid {
+	--codiffy-box-columns: 3;
+	display: grid;
+	grid-template-columns: repeat(var(--codiffy-box-columns), minmax(0, 1fr));
+	gap: 16px;
+	margin: 0 0 1em;
+	padding: 0;
+	list-style: none;
+}
+@media (max-width: 600px) {
+	.codiffy-box-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+.codiffy-box-item {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	margin: 0;
+	padding: 10px;
+	border: 1px solid rgba(127, 127, 127, 0.35);
+	border-radius: 6px;
+	font-size: 0.9em;
+	line-height: 1.35;
+}
+.codiffy-box-item.is-chosen {
+	border-color: currentColor;
+	box-shadow: inset 0 0 0 1px currentColor;
+}
+.codiffy-box-item.is-out-of-stock {
+	opacity: 0.6;
+}
+.codiffy-box-image img {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 1;
+	object-fit: cover;
+	border-radius: 4px;
+}
+.codiffy-box-name {
+	font-weight: 600;
+}
+.codiffy-box-stock p,
+.codiffy-box-stock .stock {
+	margin: 0;
+	font-size: 0.9em;
+}
+.codiffy-box-qty {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	margin-top: auto;
+}
+.codiffy-box-qty button {
+	min-width: 36px;
+	min-height: 36px;
+	padding: 0;
+	border: 1px solid currentColor;
+	border-radius: 4px;
+	background: transparent;
+	color: inherit;
+	font-size: 1.2em;
+	line-height: 1;
+	cursor: pointer;
+}
+.codiffy-box-qty button:disabled {
+	opacity: 0.35;
+	cursor: not-allowed;
+}
+.codiffy-box-qty input {
+	width: 3.5em;
+	min-height: 36px;
+	padding: 2px 4px;
+	text-align: center;
+	-moz-appearance: textfield;
+	appearance: textfield;
+}
+.codiffy-box-qty input::-webkit-outer-spin-button,
+.codiffy-box-qty input::-webkit-inner-spin-button {
+	margin: 0;
+	-webkit-appearance: none;
+}
+.codiffy-box button:focus-visible,
+.codiffy-box input:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+.codiffy-box-summary {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 12px 0;
+	border-top: 1px solid rgba(127, 127, 127, 0.35);
+}
+.codiffy-box-status {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 12px;
+	margin: 0;
+}
+.codiffy-box-hint {
+	flex-basis: 100%;
+	font-size: 0.9em;
+}
+.codiffy-box .single_add_to_cart_button:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
