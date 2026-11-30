@@ -3,7 +3,7 @@
  * Plugin Name:       Codiffy Box Builder for WooCommerce
  * Plugin URI:        https://codiffy.com/plugins/codiffy-box-builder-for-woocommerce/
  * Description:       Adds a "Box (build your own)" product type: customers fill a gift or mix-and-match box from the products you choose, with live totals and server-checked rules.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -13,14 +13,14 @@
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       codiffy-box-builder-for-woocommerce
  * WC requires at least: 8.0
- * WC tested up to:   11.2
+ * WC tested up to:   11.3
  *
  * @package Codiffy_Box_Builder
  */
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'CODIFFY_BOX_BUILDER_VERSION', '1.0.0' );
+define( 'CODIFFY_BOX_BUILDER_VERSION', '1.0.1' );
 define( 'CODIFFY_BOX_BUILDER_FILE', __FILE__ );
 define( 'CODIFFY_BOX_BUILDER_DIR', plugin_dir_path( __FILE__ ) );
 define( 'CODIFFY_BOX_BUILDER_URL', plugin_dir_url( __FILE__ ) );

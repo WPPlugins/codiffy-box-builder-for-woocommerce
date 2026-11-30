@@ -4,7 +4,7 @@ Tags: woocommerce, gift box, build your own box, product box, custom box
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -102,6 +102,9 @@ The plugin stores no options of its own. The box settings stay on your box produ
 
 == Changelog ==
 
+= 1.0.1 =
+* Tested with WordPress 7.1.5 and WooCommerce 11.3.1. No code changes.
+
 = 1.0.0 =
 * First public release on WordPress.org, rebuilt from Codiffy's in-house "Box Products" plugin.
 * New: storefront box builder with +/- controls, live counter and total, and "Load more".
@@ -111,6 +114,9 @@ The plugin stores no options of its own. The box settings stay on your box produ
 * Improved: works with block themes and the block cart and checkout; accessible controls.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Compatibility update: tested with WordPress 7.1.5 and WooCommerce 11.3.1.
 
 = 1.0.0 =
 First public release.
